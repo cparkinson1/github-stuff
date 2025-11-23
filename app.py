@@ -6,3 +6,5 @@ hours = float(hours)
 
 # Perform a calculation
 weekly_hours = hours * 7
+# Display result to the user (Task 4)
+print(f"You are on track to study {weekly_hours} hours this week.")
